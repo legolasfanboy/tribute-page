@@ -1,0 +1,24 @@
+* {
+  box-sizing: border-box;
+  font-family: Verdana, sans-serif;
+}
+body {
+  background-color: rgba(100, 10, 10, 0.5);
+  display: flex;
+  justify-content: center;
+}
+#image {
+  height: auto;
+  max-width: 100%;
+  display: block;
+}
+#img-div {
+  border: 2px solid black;
+  background-color: white;
+  display: block;
+}
+h2 {
+  font-size: 1rem;
+  font-style: italic;
+  font-weight: normal;
+}
